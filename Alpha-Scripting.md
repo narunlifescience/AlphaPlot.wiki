@@ -1,0 +1,4 @@
+AlphaPlot supports ECMAScript like scripting language, as defined in standard [ECMA-262](http://www.ecma-international.org/publications/standards/Ecma-262.htm). Microsoft's JScript, and Netscape's JavaScript are also based on the ECMAScript standard. For an overview of ECMAScript, see the [ECMAScript reference](http://doc.qt.io/qt-5/ecmascript.html). If you are not familiar with the ECMAScript language, there are several existing tutorials and books that cover this subject, such as [JavaScript: The Definitive Guide](http://shop.oreilly.com/product/9780596805531.do).
+
+AlphaPlot scripting console acts as a command-line interpreter where you can directly enter commands & press return key to execute the code..
+![](http://s31.postimg.org/6wblqejzv/scripting.png)
