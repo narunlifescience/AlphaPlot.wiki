@@ -59,7 +59,7 @@ Note: patches may be required.. for eg arch based systems may need https://proje
 16) now we can build AlphaPlot
     
     cd ~/AlphaPlot
-    mxe-qmake-qt4
+    mxe-qmake-qt4 CONFIG+=mxe
     make
 
 After build process you will get AlphaPlot.exe inside ~/AlphaPlot/AlphaPlot directory...
