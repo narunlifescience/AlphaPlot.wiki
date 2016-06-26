@@ -5,3 +5,6 @@
 * show hide floating button at times can disappear -> (Fixed)
 * Add remove layer button on graph may not behave properly
 * explorer, log & console window QCheckbox <=> QDockWindow close sync 
+* open .aproj by double clicking the file
+* open .aproj by command line
+* implement drag n drop -> project explorer 
