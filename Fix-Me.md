@@ -5,8 +5,8 @@
 * show hide floating button at times can disappear -> (Fixed)
 * Add remove layer button on graph may not behave properly
 * explorer, log & console window QCheckbox <=> QDockWindow close sync 
-* open .aproj by double clicking the file
-* open .aproj by command line
+* open .aproj by double clicking the file (almost fixed)
+* open .aproj by command line (almost fixed)
 * implement drag n drop -> project explorer
 * properties from window titlebar context menu -> crash (simple)
-* disable windows geometry set below minimum height & width
+* disable windows geometry set below minimum height & width (simple)
