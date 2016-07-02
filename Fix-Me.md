@@ -7,4 +7,6 @@
 * explorer, log & console window QCheckbox <=> QDockWindow close sync 
 * open .aproj by double clicking the file
 * open .aproj by command line
-* implement drag n drop -> project explorer 
+* implement drag n drop -> project explorer
+* properties from window titlebar context menu -> crash (simple)
+* disable windows geometry set below minimum height & width
