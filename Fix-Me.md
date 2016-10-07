@@ -1,3 +1,4 @@
+My desk
 # Notes for me to fix
 * style change issue
 * reload icons during a color sheme change
@@ -10,3 +11,4 @@
 * implement drag n drop -> project explorer
 * properties from window titlebar context menu -> crash -> (Fixed)
 * disable windows geometry set below minimum height & width (simple)
+* Table sidebar expand collapse ->position correctly when scroll-bar appears & disappears  
