@@ -11,4 +11,4 @@ My desk
 * implement drag n drop -> project explorer
 * properties from window titlebar context menu -> crash -> (Fixed)
 * disable windows geometry set below minimum height & width (simple)
-* Table sidebar expand collapse ->position correctly when scroll-bar appears & disappears  
+* Table sidebar expand collapse ->position correctly when scroll-bar appears & disappears -> (Fixed)  
