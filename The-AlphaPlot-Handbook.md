@@ -12,7 +12,7 @@ This manual is organized in several chapters:
 
 Legal notice: Permission is granted to copy, distribute and/or modify this document under the terms of the GNU Free Documentation License, Version 1.1 or any later version published by the Free Software Foundation; with no Invariant Sections, with no Front-Cover Texts, and with no Back-Cover Texts.
 
-#What is AlphaPlot?
+# What is AlphaPlot?
 
 AlphaPlot is a free cross-platform program for two- and three-dimensional graphical presentation of data sets and for data analysis. The plots can be produced from data sets stored in tables or from analytical functions.
 
