@@ -30,3 +30,4 @@ My desk
 * multi-peak fitting can be handled better(Plot2D)
 * template loading & saving
 * data change update for nonmodel data(3D Plot)
+* better layout management system (2D Plot)
