@@ -31,3 +31,4 @@ My desk
 * template loading & saving
 * data change update for nonmodel data(3D Plot)
 * better layout management system (2D Plot)
+* box whisker, ability to show all points(2D Plot)
