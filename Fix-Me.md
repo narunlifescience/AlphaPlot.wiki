@@ -1,14 +1,30 @@
 My desk
 # Notes for me to fix
-* style change issue
-* reload icons during a color sheme change
-* correct add layer button on the graph to act correctly
+* style change issue -> (Fixed)
+* reload icons during a color sheme change -> (Fixed)
+* correct add layer button on the graph to act correctly -> (Fixed)
 * show hide floating button at times can disappear -> (Fixed)
-* Add remove layer button on graph may not behave properly (almost fixed)
+* Add remove layer button on graph may not behave properly (fixed)
 * explorer, log & console window QCheckbox <=> QDockWindow close sync -> (Fixed)
-* open .aproj by double clicking the file (almost fixed)
-* open .aproj by command line (almost fixed)
-* implement drag n drop -> project explorer
+* open .aproj by double clicking the file (fixed)
+* open .aproj by command line (fixed)
 * properties from window titlebar context menu -> crash -> (Fixed)
-* disable windows geometry set below minimum height & width (simple)
-* Table sidebar expand collapse ->position correctly when scroll-bar appears & disappears -> (Fixed)  
+* disable windows geometry set below minimum height & width (Fixed)
+* Table sidebar expand collapse ->position correctly when scroll-bar appears & disappears -> (Fixed) 
+
+# For next release (v1.012)
+* QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
+* implement drag n drop -> project explorer
+* 2D axis ending color change with axis stroke color change
+* Preferences/settings window complete redesign & fix the broken bit
+* implement saving 3Dplots to .aproj file
+* fix date time selection in Tables
+* make the entire font, color property row clickable instead of a button at the end
+* make image item resizeable (plot2D)
+* Ability to add an image as backgrounds (plot2D)
+* fix vector plots(the arrows may not be correctly drawn)
+* Ability to customize histogram (bin etc..)
+* Add brush pattern selection(Plot2D)
+* Edit Data in property editor -> depends (Plot2D, 3D)
+* make function editable (Plot2D, 3D)
+* multi-peak fitting can be handled better(Plot2D)
