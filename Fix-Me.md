@@ -28,3 +28,4 @@ My desk
 * Edit Data in property editor -> depends (Plot2D, 3D)
 * make function editable (Plot2D, 3D)
 * multi-peak fitting can be handled better(Plot2D)
+* template loading & saving
