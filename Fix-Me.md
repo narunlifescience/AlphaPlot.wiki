@@ -29,3 +29,4 @@ My desk
 * make function editable (Plot2D, 3D)
 * multi-peak fitting can be handled better(Plot2D)
 * template loading & saving
+* data change update for nonmodel data(3D Plot)
