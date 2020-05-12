@@ -1,2 +1,2 @@
-Welcome to the AlphaPlot wiki!
+Welcome to the AlphaPlot wiki:
 http://alphaplot.sourceforge.net/wiki
