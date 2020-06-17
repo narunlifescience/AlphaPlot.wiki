@@ -1,4 +1,28 @@
 My desk
+
+# For next release (v1.012)
+* use qt functions for zlib (Fixed)
+* add margin adjustments for layouts (Fixed) [saving not complete]
+* QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
+* implement drag n drop -> project explorer
+* 2D axis ending color change with axis stroke color change
+* Preferences/settings window complete redesign & fix the broken bit
+* implement saving 3Dplots to .aproj file
+* fix date time selection in Tables
+* make the entire font, color property row clickable instead of a button at the end
+* make image item resizeable (plot2D)
+* Ability to add an image as backgrounds (plot2D)
+* fix vector plots(the arrows may not be correctly drawn)
+* Ability to customize histogram (bin etc..) (Fixed) [loading crash issue still exist]
+* Add brush pattern selection(Plot2D)
+* Edit Data in property editor -> depends (Plot2D, 3D)
+* make function editable (Plot2D, 3D)
+* multi-peak fitting can be handled better(Plot2D)
+* template loading & saving
+* data change update for nonmodel data(3D Plot)
+* better layout management system (2D Plot)
+* box whisker, ability to show all points(2D Plot)
+
 # Notes for me to fix
 * style change issue -> (Fixed)
 * reload icons during a color sheme change -> (Fixed)
@@ -11,24 +35,3 @@ My desk
 * properties from window titlebar context menu -> crash -> (Fixed)
 * disable windows geometry set below minimum height & width (Fixed)
 * Table sidebar expand collapse ->position correctly when scroll-bar appears & disappears -> (Fixed) 
-
-# For next release (v1.012)
-* QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
-* implement drag n drop -> project explorer
-* 2D axis ending color change with axis stroke color change
-* Preferences/settings window complete redesign & fix the broken bit
-* implement saving 3Dplots to .aproj file
-* fix date time selection in Tables
-* make the entire font, color property row clickable instead of a button at the end
-* make image item resizeable (plot2D)
-* Ability to add an image as backgrounds (plot2D)
-* fix vector plots(the arrows may not be correctly drawn)
-* Ability to customize histogram (bin etc..)
-* Add brush pattern selection(Plot2D)
-* Edit Data in property editor -> depends (Plot2D, 3D)
-* make function editable (Plot2D, 3D)
-* multi-peak fitting can be handled better(Plot2D)
-* template loading & saving
-* data change update for nonmodel data(3D Plot)
-* better layout management system (2D Plot)
-* box whisker, ability to show all points(2D Plot)
