@@ -9,7 +9,7 @@ MXE is a version of MinGW that has been compiled on Linux and acts as a cross-co
 
 3) Install dependencies required by Alphaplot(this may take some time)
 
-    make qt5 gsl zlib
+    make qt5 gsl
 
 4) Create a symbolic link of MXE version of qmake(qt5) & minGW and copy it to /bin directory     
 Note:Qt 4 is in the "qt" subdirectory. Qt 5 is in the "qt5" subdirectory (use Qt5(>5.6))
