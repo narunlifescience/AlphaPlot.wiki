@@ -4,6 +4,7 @@ My desk
 * use qt functions for zlib (Fixed)
 * add margin adjustments for layouts (Fixed) [saving not complete]
 * QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
+* Function plot line unable to set properties (color, style)
 * implement drag n drop -> project explorer
 * 2D axis ending color change with axis stroke color change
 * Preferences/settings window complete redesign & fix the broken bit
