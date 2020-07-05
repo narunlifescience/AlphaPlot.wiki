@@ -5,7 +5,7 @@ My desk
 * add margin adjustments for layouts -> (Fixed)
 * QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
 * Function plot line unable to set properties (color, style) -> (unable to reproduce in kde)
-* implement drag n drop -> project explorer
+* implement drag n drop -> project explorer -> (fixed)
 * 2D axis ending color change with axis stroke color change -> (changes with subtick color) -> (fixed)
 * Preferences/settings window complete redesign & fix the broken bit
 * implement saving 3Dplots to .aproj file
