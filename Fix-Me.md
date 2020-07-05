@@ -6,7 +6,7 @@ My desk
 * QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
 * Function plot line unable to set properties (color, style) -> (unable to reproduce in kde)
 * implement drag n drop -> project explorer
-* 2D axis ending color change with axis stroke color change
+* 2D axis ending color change with axis stroke color change -> (changes with subtick color) -> (fixed)
 * Preferences/settings window complete redesign & fix the broken bit
 * implement saving 3Dplots to .aproj file
 * fix date time selection in Tables
@@ -21,7 +21,7 @@ My desk
 * multi-peak fitting can be handled better(Plot2D)
 * template loading & saving -> (fixed)
 * data change update for nonmodel data(3D Plot)
-* better layout management system (2D Plot)
+* better layout management system (2D Plot) -> (fixed)
 * box whisker, ability to show all points(2D Plot)
 
 # Notes for me to fix
