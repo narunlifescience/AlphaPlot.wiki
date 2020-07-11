@@ -14,7 +14,7 @@ My desk
 * make image item resizeable (plot2D)
 * Ability to add an image as backgrounds (plot2D)
 * fix vector plots(the arrows may not be correctly drawn)
-* Ability to customize histogram (bin etc..) (Fixed) [loading crash issue still exist]
+* Ability to customize histogram (bin etc..) -> (Fixed)
 * Add brush pattern selection(Plot2D) -> (Fixed)
 * Edit Data in property editor -> depends (Plot2D, 3D)
 * make function editable (Plot2D, 3D)
