@@ -9,13 +9,13 @@ My desk
 * template loading & saving -> (fixed)
 * implement drag n drop -> project explorer -> (fixed)
 * 2D axis ending color change with axis stroke color change -> (changes with subtick color) -> (fixed)
+* fix vector plots(the arrows may not be correctly drawn) -> (fixed)
 * Preferences/settings window complete redesign & fix the broken bit
 * implement saving 3Dplots to .aproj file
 * fix date time selection in Tables
 * make the entire font, color property row clickable instead of a button at the end
 * make image item resizeable (plot2D)
 * Ability to add an image as backgrounds (plot2D)
-* fix vector plots(the arrows may not be correctly drawn)
 * Edit Data in property editor -> depends (Plot2D, 3D)
 * make function editable (Plot2D, 3D)
 * multi-peak fitting can be handled better(Plot2D)
