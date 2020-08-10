@@ -12,6 +12,7 @@ My desk
 * fix vector plots(the arrows may not be correctly drawn) -> (fixed)
 * property browser canvas right click swap layout option
 * open image opens image in graph 2d canvas but save not implimented
+* selected window glow effect settings in preferences
 * Preferences/settings window complete redesign & fix the broken bit
 * implement saving 3Dplots to .aproj file
 * fix date time selection in Tables
