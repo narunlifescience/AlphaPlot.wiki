@@ -12,6 +12,7 @@ My desk
 * fix vector plots(the arrows may not be correctly drawn) -> (fixed)
 * drag should be only allowed for graphs if the data containers are dragged; otherwise opening the project file will crash
 * stacked and grouped bars should come as child elements to a root stacked bar/grouped bar
+* Legend title save not implimented
 * property browser canvas right click swap layout option
 * open image opens image in graph 2d canvas but save not implimented
 * selected window glow effect settings in preferences
