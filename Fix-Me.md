@@ -10,6 +10,8 @@ My desk
 * implement drag n drop -> project explorer -> (fixed)
 * 2D axis ending color change with axis stroke color change -> (changes with subtick color) -> (fixed)
 * fix vector plots(the arrows may not be correctly drawn) -> (fixed)
+* property browser canvas right click swap layout option
+* open image opens image in graph 2d canvas but save not implimented
 * Preferences/settings window complete redesign & fix the broken bit
 * implement saving 3Dplots to .aproj file
 * fix date time selection in Tables
