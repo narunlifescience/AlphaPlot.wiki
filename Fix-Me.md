@@ -10,6 +10,7 @@ My desk
 * implement drag n drop -> project explorer -> (fixed)
 * 2D axis ending color change with axis stroke color change -> (changes with subtick color) -> (fixed)
 * fix vector plots(the arrows may not be correctly drawn) -> (fixed)
+* fix legend item order based on the graph layer order
 * drag should be only allowed for graphs if the data containers are dragged; otherwise opening the project file will crash
 * stacked and grouped bars should come as child elements to a root stacked bar/grouped bar
 * Legend title save not implimented
