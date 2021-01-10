@@ -13,9 +13,10 @@ My desk
 * fix legend item order based on the graph layer order
 * drag should be only allowed for graphs if the data containers are dragged; otherwise opening the project file will crash
 * stacked and grouped bars should come as child elements to a root stacked bar/grouped bar
-* Legend title save not implimented
-* property browser canvas right click swap layout option -> (fixed)
-* open image opens image in graph 2d canvas but save not implimented
+* Legend title save not implemented
+* property browser canvas right-click swap layout option -> (fixed)
+* open image opens the image in graph 2d canvas but save not implemented
+* plot a graph and change x or y axis to a different data type (this will mess up the graph)
 * selected window glow effect settings in preferences
 * Preferences/settings window complete redesign & fix the broken bit
 * implement saving 3Dplots to .aproj file
