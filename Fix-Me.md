@@ -12,8 +12,7 @@ My desk
 * fix vector plots(the arrows may not be correctly drawn) -> (fixed)
 * fix legend item order based on the graph layer order
 * drag should be only allowed for graphs if the data containers are dragged; otherwise opening the project file will crash -> (fixed)
-* stacked and grouped bars should come as child elements to a root stacked bar/grouped bar
-* Legend title save not implemented
+* Legend title save not implemented -> (fixed)
 * property browser canvas right-click swap layout option -> (fixed)
 * open image opens the image in graph 2d canvas but save not implemented
 * plot a graph and change x or y axis to a different data type (this will mess up the graph)
@@ -31,6 +30,7 @@ My desk
 * box whisker, ability to show all points(2D Plot)
 * Function plot line unable to set properties (color, style) -> (unable to reproduce in kde)
 * QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
+* stacked and grouped bars should come as child elements to a root stacked bar/grouped bar -> (this will create probems with layer swap)
 
 # Notes for me to fix
 * style change issue -> (Fixed)
