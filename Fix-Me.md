@@ -13,11 +13,11 @@ My desk
 * drag should be only allowed for graphs if the data containers are dragged; otherwise opening the project file will crash -> (fixed)
 * Legend title save not implemented -> (fixed)
 * property browser canvas right-click swap layout option -> (fixed)
+* selected window glow effect settings in preferences -> (fixed)
+* implement saving 3Dplots to .aproj file -> (fixed)
 * open image opens the image in graph 2d canvas but save not implemented
 * plot a graph and change x or y axis to a different data type (this will mess up the graph)
-* selected window glow effect settings in preferences -> (fixed)
 * Preferences/settings window complete redesign & fix the broken bit -> (fixing in progress)
-* implement saving 3Dplots to .aproj file
 * fix date time selection in Tables
 * make the entire font, color property row clickable instead of a button at the end
 * make image item resizeable (plot2D)
