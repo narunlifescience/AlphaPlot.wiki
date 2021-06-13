@@ -24,6 +24,7 @@ My desk
 * Ability to add an image as backgrounds (plot2D)
 * Edit Data in property editor -> depends (Plot2D, 3D)
 * make function editable (Plot2D, 3D)
+* print with transparent background issue (Plot 2D)
 * multi-peak fitting can be handled better(Plot2D)
 * data change update for nonmodel data(3D Plot)
 * box whisker, ability to show all points(2D Plot)
