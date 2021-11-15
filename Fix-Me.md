@@ -15,6 +15,7 @@ My desk
 * property browser canvas right-click swap layout option -> (fixed)
 * selected window glow effect settings in preferences -> (fixed)
 * implement saving 3Dplots to .aproj file -> (fixed)
+* Function plot line unable to set properties (color, style) -> (fixed)
 * open image opens the image in graph 2d canvas but save not implemented
 * plot a graph and change x or y axis to a different data type (this will mess up the graph)
 * Preferences/settings window complete redesign & fix the broken bit -> (fixing in progress)
@@ -29,7 +30,6 @@ My desk
 * data change update for nonmodel data(3D Plot)
 * box whisker, ability to show all points(2D Plot)
 * fix legend item order based on the graph layer order
-* Function plot line unable to set properties (color, style) -> (unable to reproduce in kde)
 * QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
 * stacked and grouped bars should come as child elements to a root stacked bar/grouped bar -> (this will create probems with layer swap)
 
