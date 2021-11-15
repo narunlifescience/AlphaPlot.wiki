@@ -16,12 +16,12 @@ My desk
 * selected window glow effect settings in preferences -> (fixed)
 * implement saving 3Dplots to .aproj file -> (fixed)
 * Function plot line unable to set properties (color, style) -> (fixed)
+* make image item resizeable (plot2D) -> (fixed)
 * open image opens the image in graph 2d canvas but save not implemented
 * plot a graph and change x or y axis to a different data type (this will mess up the graph)
 * Preferences/settings window complete redesign & fix the broken bit -> (fixing in progress)
 * fix date time selection in Tables
 * make the entire font, color property row clickable instead of a button at the end
-* make image item resizeable (plot2D)
 * Ability to add an image as backgrounds (plot2D)
 * Edit Data in property editor -> depends (Plot2D, 3D)
 * make function editable (Plot2D, 3D)
