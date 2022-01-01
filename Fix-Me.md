@@ -19,10 +19,10 @@ My desk
 * make image item resizeable (plot2D) -> (fixed)
 * print with transparent background issue (Plot 2D) -> (fixed)
 * fix legend item custom order -> (fixed)
+* fix date time selection in Tables -> (fixed)
 * open image opens the image in graph 2d canvas but save not implemented
 * plot a graph and change x or y axis to a different data type (this will mess up the graph)
 * Preferences/settings window complete redesign & fix the broken bit -> (fixing in progress)
-* fix date time selection in Tables
 * make the entire font, color property row clickable instead of a button at the end
 * Ability to add an image as backgrounds (plot2D)
 * Edit Data in property editor -> depends (Plot2D, 3D)
