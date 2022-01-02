@@ -20,18 +20,18 @@ My desk
 * print with transparent background issue (Plot 2D) -> (fixed)
 * fix legend item custom order -> (fixed)
 * fix date time selection in Tables -> (fixed)
-* open image opens the image in graph 2d canvas but save not implemented
-* plot a graph and change x or y axis to a different data type (this will mess up the graph)
+* open image opens the image in graph 2d canvas but save not implemented -> (fixed)
 * Preferences/settings window complete redesign & fix the broken bit -> (fixing in progress)
 * make the entire font, color property row clickable instead of a button at the end
 * Ability to add an image as backgrounds (plot2D)
-* Edit Data in property editor -> depends (Plot2D, 3D)
 * make function editable (Plot2D, 3D)
 * multi-peak fitting can be handled better(Plot2D)
 * data change update for nonmodel data(3D Plot)
 * box whisker, ability to show all points(2D Plot)
 * QWindow embedded into QWidget not behaving properly (probably an issue with Qt)
-* stacked and grouped bars should come as child elements to a root stacked bar/grouped bar -> (this will create probems with layer swap)
+* Edit Data in property editor -> depends (Plot2D, 3D: bad idea)
+* plot a graph and change x or y axis to a different data type (this will mess up the graph: bad idea)
+* stacked and grouped bars should come as child elements to a root stacked bar/grouped bar -> (this will create problems with layer swap: bad idea)
 
 # Notes for me to fix
 * style change issue -> (Fixed)
