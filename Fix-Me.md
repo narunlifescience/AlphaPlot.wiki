@@ -4,6 +4,8 @@ My desk
 * fix style alpha dark along all platforms
 * show associated plots on table & matrix
 * object browser selection reflect graph2d selection
+* write a property browser from scratch tree view model
+* start porting to QT6
 
 # For next release (v1.02)
 * use qt functions for zlib -> (Fixed)
