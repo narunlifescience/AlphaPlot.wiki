@@ -6,6 +6,7 @@ My desk
 * object browser selection reflect graph2d selection
 * write a property browser from scratch tree view model
 * start porting to QT6
+* use metainfo.xml for all the version & weblinks related data
 
 # For next release (v1.02)
 * use qt functions for zlib -> (Fixed)
