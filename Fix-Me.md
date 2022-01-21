@@ -1,6 +1,11 @@
 My desk
 
-# For next release (v1.012)
+# For next release (v1.03)
+* fix style alpha dark along all platforms
+* show associated plots on table & matrix
+* object browser selection reflect graph2d selection
+
+# For next release (v1.02)
 * use qt functions for zlib -> (Fixed)
 * add margin adjustments for layouts -> (Fixed)
 * Ability to customize histogram (bin etc..) -> (Fixed)
